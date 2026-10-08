@@ -119,19 +119,29 @@
 <body>
 <div class="wrap">
   <h1>To review</h1>
-  <p class="sub">8 waiting. Watch, then tell any agent to approve or reject by number.
+  <p class="sub">9 waiting. Watch, then tell any agent to approve or reject by number.
   Everything already deployed, buried or from the first 48 hours is filed below.</p>
   <!-- Jump links. On a phone the graveyard sits below eight videos, so without
        these it is effectively hidden, and a section nobody can reach may as well
        not exist. Anchors rather than script, so it works with nothing loaded. -->
   <nav class="jump">
-    <a href="#s-review">8 to review</a>
+    <a href="#s-review">9 to review</a>
     <a href="#s-deployed">3 deployed</a>
     <a href="#s-graveyard">7 buried</a>
     <a href="#s-og">8 OG</a>
   </nav>
 
   <a id="s-review"></a>
+  <article class="item pending sec-review">
+    <div class="hd"><span class="proj">retina</span><h2>sac_mosaic_48</h2><span class="badge">pending</span></div>
+    <video controls playsinline muted loop preload="metadata" poster="media/retina_sac_mosaic_48.jpg">
+      <source src="media/retina_sac_mosaic_48.mp4" type="video/mp4">
+    </video>
+    <p class="meta">#27 &middot; 10s &middot; 240 frames &middot; 4.4 MB &middot; 2026-10-08T01:51:29</p>
+    <p class="note">The starburst mosaic again, now 48 cells not 24. Same script and same move as the 31 July film that is live on the page, so the shot is proven; only the cell count changed, because selection moved off the stale has_mesh column onto meshes_clean. New out= name on purpose: it must not touch the live 24 cell render or its _frames folder.</p>
+    
+    
+  </article>
   <article class="item pending sec-review">
     <div class="hd"><span class="proj">brain</span><h2>hairy_brain_360_rainbow</h2><span class="badge">pending</span></div>
     <video controls playsinline muted loop preload="metadata" poster="media/brain_hairy_brain_360_rainbow.jpg">
@@ -183,16 +193,6 @@
     
   </article>
   <article class="item pending sec-review">
-    <div class="hd"><span class="proj">retina</span><h2>ds_mosaic_364_sequence</h2><span class="badge">pending</span></div>
-    <video controls playsinline muted loop preload="metadata" poster="media/retina_ds_mosaic_364_sequence.jpg">
-      <source src="media/retina_ds_mosaic_364_sequence.mp4" type="video/mp4">
-    </video>
-    <p class="meta">#21 &middot; 39s &middot; 937 frames &middot; 5 MB &middot; 2026-08-03T12:11:54</p>
-    <p class="note">Full sequence: five recording fields, recoloured to cell type, non-selective cells fall away, then the bar sweeps. 937 frames, 39s. Each stage labelled with the key true of it. The 324 opening and closing frames are dissolves in linear light, not renders: nothing moves in this film except colour.</p>
-    
-    
-  </article>
-  <article class="item pending sec-review">
     <div class="hd"><span class="proj">banc</span><h2>shotB_descending_v2</h2><span class="badge">pending</span></div>
     <video controls playsinline muted loop preload="metadata" poster="media/banc_shotB_descending_v2.jpg">
       <source src="media/banc_shotB_descending_v2.mp4" type="video/mp4">
@@ -212,10 +212,30 @@
     
     
   </article>
+  <article class="item pending sec-review">
+    <div class="hd"><span class="proj">retina</span><h2>ds_mosaic_v4</h2><span class="badge">pending</span></div>
+    <video controls playsinline muted loop preload="metadata" poster="media/retina_ds_mosaic_v4.jpg">
+      <source src="media/retina_ds_mosaic_v4.mp4" type="video/mp4">
+    </video>
+    <p class="meta">#14 &middot; 24s &middot; 576 frames &middot; 2 MB &middot; 2026-07-31T10:49:11</p>
+    <p class="note">Corrected: cells now fire on the binned reported preferred direction, so hue and compass agree. Ghost raised so the mosaic stays visible between sweeps.</p>
+    
+    
+  </article>
 
   <a id="s-deployed"></a><details class="depwrap" open>
     <summary><span class="sicon">&#9679;</span>Deployed<span class="scount">3</span><span class="sopen">already on a site</span></summary>
     <p class="sblurb">Byte-for-byte identical to a file currently sitting in a project repo. Verified by hash, not by filename.</p>
+  <article class="item pending sec-deployed">
+    <div class="hd"><span class="proj">retina</span><h2>ds_mosaic_364_sequence</h2><span class="badge">pending</span></div>
+    <video controls playsinline muted loop preload="metadata" poster="media/retina_ds_mosaic_364_sequence.jpg">
+      <source src="media/retina_ds_mosaic_364_sequence.mp4" type="video/mp4">
+    </video>
+    <p class="meta">#21 &middot; 39s &middot; 937 frames &middot; 5 MB &middot; 2026-08-03T12:11:54</p>
+    <p class="note">Full sequence: five recording fields, recoloured to cell type, non-selective cells fall away, then the bar sweeps. 937 frames, 39s. Each stage labelled with the key true of it. The 324 opening and closing frames are dissolves in linear light, not renders: nothing moves in this film except colour.</p>
+    
+    <p class="live"><span class="dot"></span>live at <a href="https://amyleesterling.github.io/retina/">https://amyleesterling.github.io/retina/</a> as <code>ds_mosaic.mp4</code></p>
+  </article>
   <article class="item pending sec-deployed">
     <div class="hd"><span class="proj">microns</span><h2>cortex_orbit_type_labelled</h2><span class="badge">pending</span></div>
     <video controls playsinline muted loop preload="metadata" poster="media/microns_cortex_orbit_type_labelled.jpg">
@@ -225,16 +245,6 @@
     <p class="note">Cell-type orbit with the burned-in legend: every type with its swatch, full name and count, plus 'colour is identity, not depth'. Live on the cortex page.</p>
     
     <p class="live"><span class="dot"></span>live at <a href="https://amyleesterling.github.io/microns/">https://amyleesterling.github.io/microns/</a> as <code>cortex_by_type.mp4</code></p>
-  </article>
-  <article class="item pending sec-deployed">
-    <div class="hd"><span class="proj">retina</span><h2>ds_mosaic_v4</h2><span class="badge">pending</span></div>
-    <video controls playsinline muted loop preload="metadata" poster="media/retina_ds_mosaic_v4.jpg">
-      <source src="media/retina_ds_mosaic_v4.mp4" type="video/mp4">
-    </video>
-    <p class="meta">#14 &middot; 24s &middot; 576 frames &middot; 2 MB &middot; 2026-07-31T10:49:11</p>
-    <p class="note">Corrected: cells now fire on the binned reported preferred direction, so hue and compass agree. Ghost raised so the mosaic stays visible between sweeps.</p>
-    
-    <p class="live"><span class="dot"></span>live at <a href="https://amyleesterling.github.io/retina/">https://amyleesterling.github.io/retina/</a> as <code>ds_mosaic.mp4</code></p>
   </article>
   <article class="item approved sec-deployed">
     <div class="hd"><span class="proj">retina</span><h2>sac_mosaic</h2><span class="badge">approved</span></div>
