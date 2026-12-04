@@ -1,5 +1,5 @@
 {
-    "next_id":  28,
+    "next_id":  29,
     "items":  [
                   {
                       "id":  1,
@@ -446,6 +446,22 @@
                       "note":  "The starburst mosaic again, now 48 cells not 24. Same script and same move as the 31 July film that is live on the page, so the shot is proven; only the cell count changed, because selection moved off the stale has_mesh column onto meshes_clean. New out= name on purpose: it must not touch the live 24 cell render or its _frames folder.",
                       "review_note":  "",
                       "source":  "D:\\Meshes\\renders\\retina_sac_mosaic_48.mp4"
+                  },
+                  {
+                      "id":  28,
+                      "job":  29,
+                      "project":  "pyr",
+                      "name":  "holiday_card_still",
+                      "video":  "media/pyr_holiday_card_still.mp4",
+                      "poster":  "media/pyr_holiday_card_still.jpg",
+                      "size_mb":  19.6,
+                      "seconds":  0,
+                      "frames":  0,
+                      "rendered":  "2026-12-04T01:00:35",
+                      "status":  "pending",
+                      "note":  "One still, print size, for the Pyr holiday card. Same scene checked as stills at 1400 and 2100 px on 3 Dec: bulbs rainbow, 46 ornaments, framing 86 pct fill. About 90 s.",
+                      "review_note":  "",
+                      "source":  "D:/Meshes/holiday_card/final_4200.png"
                   }
               ]
 }
