@@ -1,5 +1,5 @@
 {
-    "next_id":  32,
+    "next_id":  33,
     "items":  [
                   {
                       "id":  1,
@@ -510,6 +510,22 @@
                       "note":  "One still, print size, direction selective ganglion cell card. Checked as a still at 1400 px on 4 Dec: 221 bulbs, 35 ornaments, axon runs off the top.",
                       "review_note":  "",
                       "source":  "D:\\Meshes\\holiday_card\\final_dsgc_4200.png"
+                  },
+                  {
+                      "id":  32,
+                      "job":  33,
+                      "project":  "pyr",
+                      "name":  "holiday_360_mec_wide",
+                      "video":  "media/pyr_holiday_360_mec_wide.mp4",
+                      "poster":  "media/pyr_holiday_360_mec_wide.jpg",
+                      "size_mb":  5.7,
+                      "seconds":  12,
+                      "frames":  360,
+                      "rendered":  "2026-12-05T01:12:10",
+                      "status":  "pending",
+                      "note":  "360 turn, 12 s at 30 fps, 1920x1080. Camera and studio lights orbit; framed for the widest moment. Turn mode checked as stills 4 Dec on CT1 wide (beats 1, 91, 136) and starburst tall (1, 46, 91): lit, in frame, about 2 s a frame. PNG sequence, resumable.",
+                      "review_note":  "",
+                      "source":  "D:\\Meshes\\holiday_card\\spin\\mec_360_wide.mp4"
                   }
               ]
 }
