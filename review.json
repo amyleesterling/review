@@ -1,5 +1,5 @@
 {
-    "next_id":  40,
+    "next_id":  41,
     "items":  [
                   {
                       "id":  1,
@@ -638,6 +638,22 @@
                       "note":  "360 turn, 12 s at 30 fps, 1080x1920. Camera and studio lights orbit; framed for the widest moment. Turn mode checked as stills 4 Dec on CT1 wide (beats 1, 91, 136) and starburst tall (1, 46, 91): lit, in frame, about 2 s a frame. PNG sequence, resumable.",
                       "review_note":  "",
                       "source":  "D:\\Meshes\\holiday_card\\spin\\dsgc_360_tall.mp4"
+                  },
+                  {
+                      "id":  40,
+                      "job":  41,
+                      "project":  "pyr",
+                      "name":  "holiday_menorah_light_wide",
+                      "video":  "media/pyr_holiday_menorah_light_wide.mp4",
+                      "poster":  "media/pyr_holiday_menorah_light_wide.jpg",
+                      "size_mb":  0.5,
+                      "seconds":  11,
+                      "frames":  330,
+                      "rendered":  "2026-12-05T02:24:28",
+                      "status":  "pending",
+                      "note":  "Menorah lights one candle at a time: shamash first, then one a second, 11 s at 30 fps. Fixed camera. Beats 1, 25, 150, 320 checked as stills 4 Dec at 1280x720: lit, in frame, flames arrive in order, under 3 s a frame. PNG sequence, resumable.",
+                      "review_note":  "",
+                      "source":  "D:/Meshes/holiday_card/spin/menorah_light_wide.mp4"
                   }
               ]
 }
