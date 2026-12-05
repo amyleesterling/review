@@ -1,5 +1,5 @@
 {
-    "next_id":  29,
+    "next_id":  30,
     "items":  [
                   {
                       "id":  1,
@@ -462,6 +462,22 @@
                       "note":  "One still, print size, for the Pyr holiday card. Same scene checked as stills at 1400 and 2100 px on 3 Dec: bulbs rainbow, 46 ornaments, framing 86 pct fill. About 90 s.",
                       "review_note":  "",
                       "source":  "D:/Meshes/holiday_card/final_4200.png"
+                  },
+                  {
+                      "id":  29,
+                      "job":  30,
+                      "project":  "pyr",
+                      "name":  "holiday_card_ct1",
+                      "video":  "media/pyr_holiday_card_ct1.mp4",
+                      "poster":  "media/pyr_holiday_card_ct1.jpg",
+                      "size_mb":  19.3,
+                      "seconds":  0,
+                      "frames":  0,
+                      "rendered":  "2026-12-05T01:00:49",
+                      "status":  "pending",
+                      "note":  "One still, print size, fly CT1 card. Same scene checked as a still at 1400 px on 4 Dec: 305 bulbs, 40 ornaments in the crown, framing 86 pct. 9.2M faces.",
+                      "review_note":  "",
+                      "source":  "D:\\Meshes\\holiday_card\\final_ct1_4200.png"
                   }
               ]
 }
