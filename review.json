@@ -1,5 +1,5 @@
 {
-    "next_id":  30,
+    "next_id":  31,
     "items":  [
                   {
                       "id":  1,
@@ -478,6 +478,22 @@
                       "note":  "One still, print size, fly CT1 card. Same scene checked as a still at 1400 px on 4 Dec: 305 bulbs, 40 ornaments in the crown, framing 86 pct. 9.2M faces.",
                       "review_note":  "",
                       "source":  "D:\\Meshes\\holiday_card\\final_ct1_4200.png"
+                  },
+                  {
+                      "id":  30,
+                      "job":  31,
+                      "project":  "pyr",
+                      "name":  "holiday_card_sac",
+                      "video":  "media/pyr_holiday_card_sac.mp4",
+                      "poster":  "media/pyr_holiday_card_sac.jpg",
+                      "size_mb":  17.9,
+                      "seconds":  0,
+                      "frames":  0,
+                      "rendered":  "2026-12-05T01:01:58",
+                      "status":  "pending",
+                      "note":  "One still, print size, starburst snowflake card. Checked as a still at 1400 px on 4 Dec: icy cell, 330 sparkles, no wire. Soma is clipped white, known.",
+                      "review_note":  "",
+                      "source":  "D:\\Meshes\\holiday_card\\final_sac_4200.png"
                   }
               ]
 }
