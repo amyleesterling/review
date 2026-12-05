@@ -1,5 +1,5 @@
 {
-    "next_id":  31,
+    "next_id":  32,
     "items":  [
                   {
                       "id":  1,
@@ -494,6 +494,22 @@
                       "note":  "One still, print size, starburst snowflake card. Checked as a still at 1400 px on 4 Dec: icy cell, 330 sparkles, no wire. Soma is clipped white, known.",
                       "review_note":  "",
                       "source":  "D:\\Meshes\\holiday_card\\final_sac_4200.png"
+                  },
+                  {
+                      "id":  31,
+                      "job":  32,
+                      "project":  "pyr",
+                      "name":  "holiday_card_dsgc",
+                      "video":  "media/pyr_holiday_card_dsgc.mp4",
+                      "poster":  "media/pyr_holiday_card_dsgc.jpg",
+                      "size_mb":  17.5,
+                      "seconds":  0,
+                      "frames":  0,
+                      "rendered":  "2026-12-05T01:02:44",
+                      "status":  "pending",
+                      "note":  "One still, print size, direction selective ganglion cell card. Checked as a still at 1400 px on 4 Dec: 221 bulbs, 35 ornaments, axon runs off the top.",
+                      "review_note":  "",
+                      "source":  "D:\\Meshes\\holiday_card\\final_dsgc_4200.png"
                   }
               ]
 }
