@@ -1,5 +1,5 @@
 {
-    "next_id":  37,
+    "next_id":  38,
     "items":  [
                   {
                       "id":  1,
@@ -590,6 +590,22 @@
                       "note":  "360 turn, 12 s at 30 fps, 1920x1080. Camera and studio lights orbit; framed for the widest moment. Turn mode checked as stills 4 Dec on CT1 wide (beats 1, 91, 136) and starburst tall (1, 46, 91): lit, in frame, about 2 s a frame. PNG sequence, resumable.",
                       "review_note":  "",
                       "source":  "D:\\Meshes\\holiday_card\\spin\\sac_360_wide.mp4"
+                  },
+                  {
+                      "id":  37,
+                      "job":  38,
+                      "project":  "pyr",
+                      "name":  "holiday_360_sac_tall",
+                      "video":  "media/pyr_holiday_360_sac_tall.mp4",
+                      "poster":  "media/pyr_holiday_360_sac_tall.jpg",
+                      "size_mb":  2.9,
+                      "seconds":  12,
+                      "frames":  360,
+                      "rendered":  "2026-12-05T02:02:32",
+                      "status":  "pending",
+                      "note":  "360 turn, 12 s at 30 fps, 1080x1920. Camera and studio lights orbit; framed for the widest moment. Turn mode checked as stills 4 Dec on CT1 wide (beats 1, 91, 136) and starburst tall (1, 46, 91): lit, in frame, about 2 s a frame. PNG sequence, resumable.",
+                      "review_note":  "",
+                      "source":  "D:\\Meshes\\holiday_card\\spin\\sac_360_tall.mp4"
                   }
               ]
 }
